@@ -1,0 +1,1 @@
+En esta sección se puede describir la metodología utilizada en el proyecto de evaluación, como por ejemplo el enfoque de desarrollo de software que estamos aplicando, y cómo se implementará en el contexto del proyecto.
