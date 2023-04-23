@@ -6,5 +6,5 @@ La idea de un bootcam se mantiene, las únicas cosas que cambien son:
 * Los cursos serán vendidos en la plataforma(e-commers)
 * Los cursos serán dictados mediante Discord
 
-PD: Algunos compañe
-PD: Algunos compañeros decidieron bajarse de la cursada por problemas personales y debimos sintetizar el proyecto
+
+PD: Algunos compañeros decidieron bajarse de la cursada por problemas personales y debimos sintetizar el proyecto.
