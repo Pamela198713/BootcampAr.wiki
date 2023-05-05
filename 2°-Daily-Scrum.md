@@ -30,7 +30,7 @@ Viernes 5-05
  Organizamos las Issues y el registro para realizar la Wiki.
 
 
-Domingo 7-05
+
 
 
 
