@@ -1,3 +1,4 @@
 
 Se trabajo con muchos desajustes en cuestiones de tiempos y algunos malos entendidos por falta de comunicación. A último momento se organizaron algunas páginas para realizar. Se pautaron algunas formas de trabajo para incorporar a partir delb momento hasta el final de los sprint.
 Se piensa organizar una mejor distribución de tareas con mayor tiempo.
+A pesar de las complicaciones que van surgiendo, el grupo aún posee la voluntad de sentarse a debatir para llegar a buen entendimiento, sin duda las complicaciones tanto grupales como personales de cada integrante que han surgido dificultaron el buen flujo del trabajo sobre el proyecto llevando por diversas variaciones y puntos de vista. Sin embargo, la comunicación y el orden son fundamentales para el buen desarrollo no solo de las actividades propuestas sino también personal, se pactó realizar mejores no solo para el proyecto, sino también para el mejor funcionamiento y organización como equipo de trabajo.
