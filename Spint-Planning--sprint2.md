@@ -1,2 +1,2 @@
-Se reunió el equipo de trabajo en el horario pautado.
+Se reunió el equipo de trabajo en el horario pautado. Se dio a conocer la baja de un integrante Matías Cruz. Comenzamos el 2 sprint siendo seis integrantes.
 Se crearon nuevas Us- historias de usuarios- y se distribuyeron las tareas para cada integrante. 
