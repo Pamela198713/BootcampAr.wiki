@@ -1,0 +1,2 @@
+Se realizó un trabajo en equipo mejor organizado, se pudieron distribuir de manera mas dinamicas las tareas lo que facilito ir con mas tiempo realizandolas y llegar a la fecha de entrega con menos trabas. Sigue en progreso una mejor comunicación en el grupo por motivos de horarios disponibles de cada integrante.
+Estuvimos conforme con las modificaciones de metodologia que se realizaron porque se notó que se priorizaron aspectos que antes no se habian tenido en cuenta.
