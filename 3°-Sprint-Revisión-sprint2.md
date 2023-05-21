@@ -1,0 +1,4 @@
+Se Creó servicios que consuman un API Rest de prueba para realizar las peticiones http, utiliza el servicio de HttpClient. Además se Inyectó a los componentes los correspondientes servicios. Incluye enlace de datos (Data binding).
+Se Incorporó la programación reactiva (asincrónica) mediante observables para la comunicación entre servicios y componentes.
+
+En relación a Backend se estableció el modelo de base de datos del primer sprint en Django usando clases. Se estableció el sistema de usuarios en Django-Admin (registro, login y roles) y se Creo un ABM de productos/servicios utilizando el panel de control de Django.
