@@ -1,0 +1,1 @@
+Se reune el equipo de trabajo, dia y hora acordada -miércoles 20hs- se realiza la lectura de los nuevos requerimientos del sprint 3. Se distribuyen las tareas. Se nombra nuevo Scrum Master por votación a Leonardo Vivas.
