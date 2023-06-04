@@ -7,4 +7,4 @@ La idea de un bootcam se mantiene, las únicas cosas que cambien son:
 * Los cursos serán dictados mediante Discord
 
 
-PD: Algunos compañeros decidieron bajarse de la cursada por problemas personales y debimos sintetizar el proyecto.
+PD: Algunos compañeros decidieron bajarse de la cursada -2023- por problemas personales y debimos sintetizar el proyecto. Los compañeros que se dieron de baja son: Matias Cruz, Matias Nieto y Damian.
