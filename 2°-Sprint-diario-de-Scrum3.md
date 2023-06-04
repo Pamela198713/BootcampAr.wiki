@@ -1,0 +1,1 @@
+28/05, 31/05, 2/06 Se realizan las reuniones para ir revisando el trabajo en gral y las tareas asignadas a los integrantes. No se obervan dificultades, todo va en progreso.
