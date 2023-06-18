@@ -1,0 +1,1 @@
+Primer semana (7/06 al 9/06) y Segunda semana (12/06 al 16/06) El Scrum Master realizó el seguimiento personalizado de cada integrante, se detuvo principalmente en las dificultades. Fue acompañando todo el proceso.
