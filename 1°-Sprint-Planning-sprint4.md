@@ -1,0 +1,2 @@
+Se reúne el equipo en el día y horario acordado Miércoles 7/06/23 a las 20 hs. El mismo día se elije nuevo Scrum Master por votación: Lucia Leonetti.
+Se distribuyen las nuevas tareas a los integrantes.
