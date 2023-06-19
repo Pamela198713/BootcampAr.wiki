@@ -1,1 +1,1 @@
-Welcome to the BootcampAr wiki!**
+BIENVENIDOS A LA PÁGINA DE VENTA DE CURSOS BOOTCAMPAR
