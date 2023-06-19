@@ -1,1 +1,1 @@
-**# ### Welcome to the BootcampAr wiki!**
+Welcome to the BootcampAr wiki!**
